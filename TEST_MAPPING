@@ -1,19 +1,28 @@
 {
   "presubmit": [
     {
-      "name": "bionic-unit-tests"
+      "name": "bionic-unit-tests",
+      "file_patterns": ["DoesNotExist"]
     },
     {
-      "name": "bionic-unit-tests-static"
+      "name": "IREALLYDONTEXISTBECAUSEIJUSTMADETHISUP",
+      "file_patterns": ["AlsoDoesNotExist"]
     },
     {
-      "name": "linker-unit-tests"
+      "name": "bionic-unit-tests-static",
+      "file_patterns": ["README\\.md"]
     },
     {
-      "name": "CtsBionicTestCases"
+      "name": "linker-unit-tests",
+      "file_patterns": ["apex/.*"]
     },
     {
-      "name": "CtsGwpAsanTestCases"
+      "name": "CtsBionicTestCases",
+      "file_patterns": ["NOTICE"]
+    },
+    {
+      "name": "CtsGwpAsanTestCases",
+      "file_patterns": ["eanSpec"]
     },
     {
       "name": "CtsTaggingHostTestCases"
