@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fc072a84_6532c599",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2026-07-10T13:12:56Z",
+      "side": 1,
+      "message": "changes to upstream-* files should go upstream first. in this case, to freebsd.",
+      "revId": "d1199ee8207a17260457ee077cafdd32d878f5b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
