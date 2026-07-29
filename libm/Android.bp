@@ -19,6 +19,11 @@ license {
     ],
 }
 
+filegroup {
+    name: "x86_opt_math_roundf_source",
+    srcs: ["x86_opt_math/s_roundf.c"],
+}
+
 cc_library {
     name: "libm",
     defaults: [
@@ -352,12 +357,14 @@ cc_library {
         x86: {
             srcs: [
                 "fenv-x86.c",
+                ":x86_opt_math_roundf_source",
             ],
             exclude_srcs: [
                 "upstream-freebsd/lib/msun/src/s_llrint.c",
                 "upstream-freebsd/lib/msun/src/s_llrintf.c",
                 "upstream-freebsd/lib/msun/src/s_lrint.c",
                 "upstream-freebsd/lib/msun/src/s_lrintf.c",
+                "upstream-freebsd/lib/msun/src/s_roundf.c",
             ],
             // The x86 ABI doesn't include this, which is needed for the
             // roundss/roundsd instructions that we've used since API level 23,
@@ -369,12 +376,14 @@ cc_library {
         x86_64: {
             srcs: [
                 "fenv-x86_64.c",
+                ":x86_opt_math_roundf_source",
             ],
             exclude_srcs: [
                 "upstream-freebsd/lib/msun/src/s_llrint.c",
                 "upstream-freebsd/lib/msun/src/s_llrintf.c",
                 "upstream-freebsd/lib/msun/src/s_lrint.c",
                 "upstream-freebsd/lib/msun/src/s_lrintf.c",
+                "upstream-freebsd/lib/msun/src/s_roundf.c",
             ],
             version_script: ":libm.x86_64.map",
         },
