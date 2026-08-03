@@ -20,6 +20,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "783e9a74_ea6c1116",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2026-08-03T17:09:58Z",
+      "side": 1,
+      "message": "i\u0027m assuming we should leave the actual setjmp/longjmp implementations as they are, saving and restoring the frame pointer, because the compiler presumably relies on that?",
+      "revId": "374074a6d7196dab404407d27983e34a41f2f326",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "b30fbee7_e96c1ded",
         "filename": "tests/setjmp_test.cpp",
         "patchSetId": 1
