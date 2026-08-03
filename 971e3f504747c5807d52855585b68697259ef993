@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e7f2680c_3908580f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2026-08-03T17:06:34Z",
+      "side": 1,
+      "message": "thanks, this looks obviously correct to me. can you fix the commit message to be stand-alone though, rather than referring to bugs?",
+      "revId": "971e3f504747c5807d52855585b68697259ef993",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
