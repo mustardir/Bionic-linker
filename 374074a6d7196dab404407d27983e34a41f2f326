@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8b3e31de_2a241829",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2026-08-03T17:08:21Z",
+      "side": 1,
+      "message": "lgtm, but please fix the commit message to be stand-alone (and add the suggested code comment).",
+      "revId": "374074a6d7196dab404407d27983e34a41f2f326",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b30fbee7_e96c1ded",
+        "filename": "tests/setjmp_test.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2026-08-03T17:08:21Z",
+      "side": 1,
+      "message": "add a comment here along the lines of\n```\n// s0 is used as the frame pointer, so we skip that.\n```",
+      "revId": "374074a6d7196dab404407d27983e34a41f2f326",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
