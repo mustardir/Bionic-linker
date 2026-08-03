@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0af96394_366eb157",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2026-08-03T19:17:25Z",
+      "side": 1,
+      "message": "this seems to be equivalent to the llvm-libm roundf(), which we\u0027re planning on moving to anyway...",
+      "revId": "5346dd327128f72cc2272f89a33c50c49f06e831",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
