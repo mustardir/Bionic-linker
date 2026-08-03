@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9f471475_c7fd54a9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2026-08-03T19:28:24Z",
+      "side": 1,
+      "message": "cherrypicked internally as https://googleplex-android-review.git.corp.google.com/c/platform/bionic/+/41355971. thanks!",
+      "revId": "e8ab58c542957a8ee7e5b288974e330d8732e38c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
